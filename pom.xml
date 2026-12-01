@@ -74,7 +74,7 @@
         <kotlin.version>2.4.21</kotlin.version>
         <assertj.version>3.27.7</assertj.version>
         <!-- JUnit 6 needs Java 17; stay on 5.x while the build targets Java 8 (also remove the junit-bom major-version ignore in .github/dependabot.yml) -->
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
     </properties>
 
     <modules>
